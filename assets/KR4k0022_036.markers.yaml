@@ -498,6 +498,7 @@ markers:
   - {type: paragraph-break, offset: 1134, content: '', id: KR4k0022_tls_036-6a, role: open}
   - {type: 'tls:seg', offset: 1134, content: '', id: KR4k0022_tls_036-6a.1}
   - {type: punctuation, offset: 1134, content: (, id: ''}
+  - {type: 'voice:problem', offset: 1134, length: 5, id: KR4k0022_bkk_036-bkkvprob1, source: parens, bucket: body, code: expected-close, message: 'expected '')'' after ''('' at offset 1134, got ''('' at offset 1139'}
   - {type: substitution, offset: 1135, original: 秘, replacement: 祕, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20732}}
   - {type: punctuation, offset: 1137, content: ＿, id: ''}
   - {type: punctuation, offset: 1137, content: ト, id: ''}
@@ -8438,4 +8439,4 @@ markers:
   - {type: punctuation, offset: 20691, content: �, id: ''}
   - {type: paragraph-break, offset: 20691, content: '', id: KR4k0022_tls_036-131a_end, role: close}
   back: []
-hash: sha256:a1ad8e556565ffb4590ef65330aa1953cccd5c3b6b743ff18e8f4c3d7aa4c37a
+hash: sha256:1d7b2c5dab7184135c69b0f8ada24eda56312d79af823b588f1c691f5c19eff3

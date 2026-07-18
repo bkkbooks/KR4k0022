@@ -220,6 +220,7 @@ markers:
   - {type: punctuation, offset: 550, content: ，, id: ''}
   - {type: 'tls:seg', offset: 550, content: '', id: KR4k0022_tls_070-6a.21}
   - {type: punctuation, offset: 553, content: ), id: ''}
+  - {type: 'voice:problem', offset: 553, length: 0, id: KR4k0022_bkk_070-bkkvprob1, source: parens, bucket: body, code: stray-close, message: unexpected ')' at offset 553 with no matching '('}
   - {type: punctuation, offset: 563, content: 。, id: ''}
   - {type: 'tls:seg', offset: 563, content: '', id: KR4k0022_tls_070-6a.22}
   - {type: punctuation, offset: 563, content: (, id: ''}
@@ -8067,4 +8068,4 @@ markers:
   - {type: substitution, offset: 20875, original: 您, replacement: 你, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20379}}
   - {type: paragraph-break, offset: 20876, content: '', id: KR4k0022_tls_070-132a_end, role: close}
   back: []
-hash: sha256:7af9a29f417a4331118b1807c9834d3e3d467161c610e7c0375beef5e0a3fa04
+hash: sha256:44e61b47a861566ccbe1984e463bcb6ab076c41ec55b646a04a1c4a338f1a761

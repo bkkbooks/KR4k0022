@@ -761,6 +761,7 @@ markers:
   - {type: punctuation, offset: 1872, content: ？, id: ''}
   - {type: 'tls:seg', offset: 1872, content: '', id: KR4k0022_tls_060-37a.51}
   - {type: punctuation, offset: 1875, content: ), id: ''}
+  - {type: 'voice:problem', offset: 1875, length: 0, id: KR4k0022_tls_060-bkkvprob1, source: parens, bucket: body, code: stray-close, message: unexpected ')' at offset 1875 with no matching '('}
   - {type: punctuation, offset: 1877, content: 。, id: ''}
   - {type: 'tls:seg', offset: 1877, content: '', id: KR4k0022_tls_060-37a.52}
   - {type: punctuation, offset: 1884, content: 。, id: ''}
@@ -8213,4 +8214,4 @@ markers:
   - {type: punctuation, offset: 20421, content: ), id: ''}
   - {type: paragraph-break, offset: 20422, content: '', id: KR4k0022_tls_060-288a_end, role: close}
   back: []
-hash: sha256:1b1dc649fa861e1bc161aff300eaf6eca257404aade4f63a7bb084016061dee1
+hash: sha256:0c538d66c165b44462e5aa7bc40d86a0923f880b98ee0f413348906fb4a8ef08

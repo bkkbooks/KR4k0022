@@ -394,6 +394,7 @@ markers:
   - {type: punctuation, offset: 1068, content: ？, id: ''}
   - {type: 'tls:seg', offset: 1068, content: '', id: KR4k0022_tls_081-6a.3}
   - {type: punctuation, offset: 1068, content: (, id: ''}
+  - {type: 'voice:problem', offset: 1068, length: 42, id: KR4k0022_bkk_081-bkkvprob1, source: parens, bucket: body, code: expected-close, message: 'expected '')'' after ''('' at offset 1068, got ''('' at offset 1110'}
   - {type: punctuation, offset: 1072, content: ！, id: ''}
   - {type: 'tls:seg', offset: 1072, content: '', id: KR4k0022_tls_081-6a.4}
   - {type: punctuation, offset: 1079, content: ，, id: ''}
@@ -8423,4 +8424,4 @@ markers:
   - {type: 'tls:seg', offset: 20630, content: '', id: KR4k0022_tls_081-182a.71}
   - {type: paragraph-break, offset: 20631, content: '', id: KR4k0022_tls_081-182a_end, role: close}
   back: []
-hash: sha256:e67f208cfc9f4dbdea2dd78396d93adaa31c749dda2ffabcf39c25901f25e7d2
+hash: sha256:789e63479269b1beab5de9ca8a038f7c0209e5a8947e5d7398aaac9202a98ad9
